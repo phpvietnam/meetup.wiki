@@ -14,3 +14,7 @@
   - Deployment to Cloud (Heroku, Google AppEngine, AppFog, AWS...)
 - Debugging: xdebug, z-ray, xprof
 - Micro service (silex, slimphp)
+- Testing (suggested by @kienan91 and @tien.xuan.vo)
+  - PHPUnit
+  - Karma
+  - Behat
