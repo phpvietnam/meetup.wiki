@@ -1,4 +1,4 @@
-1.PHP 7 
+- PHP 7 
 - Front-end: assetic, yeoman, backbone.js, angularjs, bootstrap, Google martial, ReactJS, …
 - Job Finding Techniques
 - Stack PHP, PSR-7, Slim, SF2 Foundation, …
@@ -6,7 +6,7 @@
 - Scrum
 - Optimise MySQL
 - Design patterns & popular principles (suggested by @huynhbathanh)
-  1. Open-Close principle
+  - Open-Close principle
   - STUPID & SOLID
   - DRY
 - Deployment (suggested by @huynhbathanh):
