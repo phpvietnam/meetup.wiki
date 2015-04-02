@@ -9,6 +9,9 @@
   - Open-Close principle
   - STUPID & SOLID
   - DRY
+  - Dependency Inversion
+  - Liskov
+  - Gang of Four (Factories, Observer)
 - Deployment (suggested by @huynhbathanh):
   - CodeShip, CirleCI, Mina/Capistrano
   - Deployment to Cloud (Heroku, Google AppEngine, AppFog, AWS...)
@@ -18,3 +21,4 @@
   - PHPUnit
   - Karma
   - Behat
+  - Mocking
