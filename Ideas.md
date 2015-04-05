@@ -15,6 +15,7 @@
 - Deployment (suggested by @huynhbathanh):
   - CodeShip, CirleCI, Mina/Capistrano
   - Deployment to Cloud (Heroku, Google AppEngine, AppFog, AWS...)
+  - Docker, Dokku, …
 - Debugging: xdebug, z-ray, xprof
 - Micro service (silex, slimphp)
 - Testing (suggested by @kienan91 and @tien.xuan.vo)
