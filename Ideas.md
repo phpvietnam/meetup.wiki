@@ -23,3 +23,7 @@
   - Karma
   - Behat
   - Mocking
+- Processes (suggested by @tien.xuan.vo)
+  - Test Driven Development
+  - Behavior Driven Development
+  - Model Base Testing
