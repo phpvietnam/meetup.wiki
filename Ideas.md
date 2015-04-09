@@ -5,6 +5,7 @@
 - Git flow
 - Scrum
 - Optimise MySQL
+- Multitask/coroutines/thread/…
 - Design patterns & popular principles (suggested by @huynhbathanh)
   - Open-Close principle
   - STUPID & SOLID
