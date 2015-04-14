@@ -28,3 +28,6 @@
   - Test Driven Development
   - Behavior Driven Development
   - Model Base Testing
+- Profiling (suggested by @tien.xuan.vo)
+  - xdebug, xhprof
+  - Reading output (kcachegrind)
