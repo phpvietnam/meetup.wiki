@@ -10,7 +10,7 @@
   - Open-Close principle
   - STUPID & SOLID
   - DRY
-  - Dependency Inversion
+  - Dependency injection
   - Liskov
   - Gang of Four (Factories, Observer)
 - Deployment (suggested by @huynhbathanh):
