@@ -31,3 +31,6 @@
 - Profiling (suggested by @tien.xuan.vo)
   - xdebug, xhprof
   - Reading output (kcachegrind)
+- Framework
+  - Symfony2
+  - Sonata Project (Symfony2 Ecommerce)
